@@ -1,4 +1,3 @@
-# Build
 1. Change to a work directory like `/var/tmp`
 2. Download the PR branch:
 ```
@@ -35,7 +34,7 @@ pip install dist/ansible_content_parser-xxxxxxx-py3-none-any.whl
 deactivate
 source venv/bin/activate
 ```
-9. Run `ansible-content-parser` with the `--version` option
+9. Run `which ansible-content-parser` to verify it is installed in the venv
 ```
-ansible-content-parser --version
+which ansible-content-parser
 ```
