@@ -4,7 +4,7 @@
 git clone git@github.com:ansible/ansible-content-parser.git
 cd ansible-content-parser/
 ```
-3. (If needed) switch a branch
+3. (If needed) switch to a branch
 ```
 git branch -a
 git switch 'branch_name_here'
